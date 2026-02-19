@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Walech NDALA - Auteur Officiel</title>
+<style>
+body {margin:0; font-family: 'Georgia', serif; background:#111; color:white;}
+header {text-align:center; padding:100px 20px;}
+h1 {color:#C6A75E; font-size:48px;}
+.button {background:#C6A75E; padding:12px 25px; color:black; text-decoration:none; font-weight:bold;}
+.section {padding:60px 20px; text-align:center;}
+</style>
+</head>
+<body>
+<header>
+<h1>WALECH NDALA</h1>
+<p>Entre l’Afrique et l’Europe, une plume au service de l’âme.</p>
+<a href="#" class="button">Acheter mes livres</a>
+</header>
+
+<div class="section">
+<h2>Mes Œuvres</h2>
+<p>Romans et essais pour éveiller, inspirer et transformer.</p>
+</div>
+
+</body>
+</html>
